@@ -1,12 +1,15 @@
 [project]
 name = "sliding"
-version = "1.0"
+version = "3.0"
 authors = [{ name = "juso" }]
 description = """\
-*Adds sliding to BL2/TPS/AoDK.*  
+*Adds sliding to BL2/TPS/AoDK.*
 Pressing crouch while sprinting will make you slide.
-If you jump while sliding, you will jump keep the momentum, which generally makes you go further.  
+Jump during a slide to keep your momentum.
+Press crouch again in the air to slide when you land. With hold-to-crouch, keep crouch held until landing.
 Sliding down slopes will accelerate you, while sliding up slopes will slow you down.
+
+If you have 'blaudio' installed, also plays a sound effect while sliding.
 """
 dependencies = [
     "uemath >= 1.0",
